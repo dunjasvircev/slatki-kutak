@@ -1,0 +1,10 @@
+# Kompajlirani fajlovi
+bin/
+*.class
+
+# Eclipse (ostaje samo .settings sa UTF-8 kodiranjem)
+.metadata/
+
+# Ostalo
+*.log
+.DS_Store
